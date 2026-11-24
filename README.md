@@ -4,7 +4,7 @@
 
 **Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
 
-`Windows & Active Directory` · `Linux` · `Networking` · `SIEM` · `DFIR` · `Python` · `Cloud Security`
+`Windows & Active Directory` · `Linux` · `Networking` · `SIEM` · `DFIR` · `Cloud Security`
 
 </div>
 
