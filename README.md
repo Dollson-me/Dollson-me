@@ -4,7 +4,7 @@
 
 **Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
 
-`Windows & Active Directory` · `Linux` · `Networking` · `SIEM` · `DFIR` · `Cloud Security`
+`Ethical Hacking` · `Networking` · `DFIR` · `Cloud Security`
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm building a hands-on cybersecurity portfolio based on a multidisciplinary training program spanning **10 technical modules**: computer networks, Windows and Linux security, network defense, security monitoring, scripting, ethical hacking, digital forensics, IoT/container security, and AWS cloud security.
+I'm building a hands-on cybersecurity portfolio based on a multidisciplinary training program spanning **10 technical modules**: computer networks, Windows and Linux security, network defense, security monitoring, scripting, ethical hacking, digital forensics, IoT/container security, and AWS cloud security and also my knowledge form courses and books.
 
 My primary career objective is to develop as a **Junior SOC Analyst / Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
 
