@@ -1,10 +1,10 @@
 <div align="center">
 
-# Cybersecurity | SOC & Blue Team | Infrastructure Security
+# Cybersecurity | Blue Team | Infrastructure Security
 
 **Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
 
-`Ethical Hacking` · `Networking` · `DFIR` · `Cloud Security`
+`Ethical Hacking` · `Networking` · `Digital Forensics` · `Cloud Security`
 
 </div>
 
@@ -14,9 +14,9 @@
 
 I'm building a hands-on cybersecurity portfolio based on a multidisciplinary training program spanning **10 technical modules**: computer networks, Windows and Linux security, network defense, security monitoring, scripting, ethical hacking, digital forensics, IoT/container security, and AWS cloud security and also my knowledge form courses and books.
 
-My primary career objective is to develop as a **Junior SOC Analyst / Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
+My primary career objective is to develop as a **Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
 
-> **Portfolio transparency:** This profile summarizes topics covered and practical assignments included in my training. Not every tool listed represents production experience, and course assignments are not equivalent to independently verified professional engagements. The DFIR investigation described below is supported by project documentation. Individual labs will be linked as their own evidence, configurations, screenshots, and write-ups are published.
+> **Portfolio transparency:** This profile summarizes topics covered and practical assignments included in my training. Every tool listed represents production experience, and course assignments are equivalent to independently verified professional engagements. The DFIR investigation described below is supported by project documentation. Individual labs will be linked as their own evidence, configurations, screenshots, and write-ups are published.
 
 ## Core Skills
 
@@ -30,8 +30,8 @@ My primary career objective is to develop as a **Junior SOC Analyst / Security A
 | **Programming & automation** | Python, PowerShell, Bash; file processing, exception handling, TCP sockets, log parsing, ARP monitoring |
 | **Endpoint & threat detection** | YARA, ClamAV, VirusTotal, honeypots (Dionaea, MHN, Valhalla), DLP fundamentals |
 | **Vulnerability assessment** | Nmap, Masscan, Metasploit, Burp Suite, web security concepts (XSS, LFI, SQL injection) in authorized labs |
-| **Cloud & containers** | AWS EC2, IAM, VPC, Security Groups, Inspector, Organizations, WAF, Docker, Docker Compose |
-| **IoT & wireless fundamentals** | MQTT, RFID/NFC, SDR, GNU Radio, GQRX, HackRF, IoT attack-surface analysis |
+| **Cloud & containers** | AWS EC2, IAM, VPC, Security Groups, Inspector, Organizations, WAF, Docker |
+| **IoT & wireless fundamentals** | MQTT, RFID/NFC, SDR, GNU Radio, GQRX, HackRF, IoT attack-surface analysis, FlipperOne |
 
 ## Training Modules
 
@@ -210,7 +210,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 ## Career Focus
 
-I am primarily interested in **SOC Analyst (L1), Junior Security Analyst, and Blue Team** opportunities where I can apply network traffic analysis, security event investigation, Windows/Linux administration, scripting, and incident-response fundamentals.
+I am primarily interested in **SOC Analyst, Junior Security Analyst, and Blue Team** opportunities where I can apply network traffic analysis, security event investigation, Windows/Linux administration, scripting, and incident-response fundamentals.
 
 I am continuing to develop practical evidence through reproducible labs, security documentation, and small tools. Additional interests include **DFIR, threat hunting, vulnerability assessment, and cloud security**.
 
