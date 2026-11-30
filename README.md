@@ -161,7 +161,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
-| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | **Documented project** — link to published repository/report when available |
+| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response">Link to knowledge base and project</a>|
 | **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
 | **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | **Course final project assignment** — add implementation URL/evidence |
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | **Training labs** — add published write-ups |
