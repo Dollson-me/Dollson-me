@@ -161,9 +161,9 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
-| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/docs/projects/index.md">Link to knowledge + project</a>|
+| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to knowledge + project</a>|
 | **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
-| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Security/docs/projects/index.md">Link to knowledge + project</a>|
+| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/tree/main/docs/projects">Link to knowledge + project</a>|
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | **Training labs** — add published write-ups |
 | **Cisco & Network Security Labs** | VLANs, routing, AAA, 802.1X, ACLs, pfSense and IDS/IPS | **Training labs** — add published configurations |
 | **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
