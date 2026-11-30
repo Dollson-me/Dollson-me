@@ -110,7 +110,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>07 — Ethical Hacking</strong></summary>
+<summary><strong><a href="https://github.com/Dollson-me/Ethical_Hacking"> 07 Ethical Hacking </a></strong></summary>
 
 **Focus:** Authorized security assessment and understanding attacker techniques.
 
@@ -122,7 +122,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>08 — Digital Forensics & Incident Response (DFIR)</strong></summary>
+<summary><strong><a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> 08 Digital Forensics & Incident Response (DFIR) </a></strong></summary>
 
 **Focus:** Investigation of incidents and analysis of digital evidence.
 
@@ -161,7 +161,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
-| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to knowledge + project</a>|
+| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
 | **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
 | **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/tree/main/docs/projects">Link to knowledge + project</a>|
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | **Training labs** — add published write-ups |
