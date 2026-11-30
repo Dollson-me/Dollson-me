@@ -86,7 +86,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>05 — Cybersecurity Infrastructure & Technology</strong></summary>
+<summary><strong><a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> 05 — Cybersecurity Infrastructure & Technology </a> </strong></summary>
 
 **Focus:** Security operations technology and centralized threat monitoring.
 
@@ -98,7 +98,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>06 — Python Security</strong></summary>
+<summary><strong> 06 — Python Security</strong></summary>
 
 **Focus:** Scripting fundamentals and security-oriented automation.
 
@@ -110,7 +110,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/Dollson-me/Ethical_Hacking"> 07 Ethical Hacking </a></strong></summary>
+<summary><strong><a href="https://github.com/Dollson-me/Ethical_Hacking"> 07 - Ethical Hacking </a></strong></summary>
 
 **Focus:** Authorized security assessment and understanding attacker techniques.
 
@@ -163,8 +163,8 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 | --- | --- | --- |
 | **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
 | **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
-| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/tree/main/docs/projects">Link to knowledge + project</a>|
-| **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | **Training labs** — add published write-ups |
+| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/tree/main/docs/projects">Link to project</a>|
+| **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects">Link to project</a>|
 | **Cisco & Network Security Labs** | VLANs, routing, AAA, 802.1X, ACLs, pfSense and IDS/IPS | **Training labs** — add published configurations |
 | **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
 | **Linux Security & Automation Labs** | SSH and web-server hardening, Bash backup, file-integrity monitoring, PAM, firewall | **Training labs** — add published scripts and evidence |
