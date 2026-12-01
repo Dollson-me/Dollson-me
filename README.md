@@ -122,7 +122,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>8 - Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
+<summary><strong>08 - Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
 
 **Focus:** Investigation of incidents and analysis of digital evidence.
 
@@ -134,7 +134,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>9 — Internet of Things, RF & Container Security</strong></summary>
+<summary><strong>09 — Internet of Things, RF & Container Security</strong></summary>
 
 **Focus:** Embedded/wireless technologies together with cloud and container fundamentals.
 
