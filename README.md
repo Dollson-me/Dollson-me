@@ -110,7 +110,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>07 - Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
+<summary><strong>07 — Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
 
 **Focus:** Authorized security assessment and understanding attacker techniques.
 
@@ -122,7 +122,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>08 - Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
+<summary><strong>08 — Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
 
 **Focus:** Investigation of incidents and analysis of digital evidence.
 
