@@ -86,7 +86,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong> 05 — Cybersecurity Infrastructure & Technology <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> Repo </a> </strong></summary>
+<summary><strong>05 — Cybersecurity Infrastructure & Technology <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> Repo </a> </strong></summary>
 
 **Focus:** Security operations technology and centralized threat monitoring.
 
@@ -98,7 +98,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong> 06 — Python Security <a href="https://github.com/Dollson-me/Python_Secutiry"> Repo </a></strong></summary>
+<summary><strong>06 — Python Security <a href="https://github.com/Dollson-me/Python_Secutiry"> Repo </a></strong></summary>
 
 **Focus:** Scripting fundamentals and security-oriented automation.
 
@@ -110,7 +110,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong> 07 - Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
+<summary><strong>07 - Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
 
 **Focus:** Authorized security assessment and understanding attacker techniques.
 
@@ -122,7 +122,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong> 08 Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
+<summary><strong>8 - Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
 
 **Focus:** Investigation of incidents and analysis of digital evidence.
 
@@ -134,7 +134,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>09 — Internet of Things, RF & Container Security</strong></summary>
+<summary><strong>9 — Internet of Things, RF & Container Security</strong></summary>
 
 **Focus:** Embedded/wireless technologies together with cloud and container fundamentals.
 
