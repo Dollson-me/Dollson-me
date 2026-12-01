@@ -86,7 +86,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> 05 — Cybersecurity Infrastructure & Technology </a> </strong></summary>
+<summary><strong> 05 — Cybersecurity Infrastructure & Technology <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> Link </a> </strong></summary>
 
 **Focus:** Security operations technology and centralized threat monitoring.
 
