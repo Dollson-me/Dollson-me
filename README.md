@@ -49,8 +49,8 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 </details>
 
-<details>
-<summary><strong>02 — Network Security</strong></summary>
+<details> 
+<summary><strong>02 — Network Security <a href="https://github.com/Dollson-me/Network_Security"> Repo </a><strong></summary>
 
 **Focus:** Defense of enterprise networks and investigation of suspicious traffic.
 
@@ -62,7 +62,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>03 — Microsoft Security <a href="https://github.com/Dollson-me/Network_Security"> Repo </a></strong></summary>
+<summary><strong>03 — Microsoft Security </strong></summary>
 https://github.com/Dollson-me/Network_Security
 **Focus:** Windows administration, domain infrastructure, and system hardening.
 
