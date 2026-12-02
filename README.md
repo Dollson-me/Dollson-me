@@ -62,8 +62,8 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>03 — Microsoft Security</strong></summary>
-
+<summary><strong>03 — Microsoft Security <a href="https://github.com/Dollson-me/Network_Security"> Repo </a></strong></summary>
+https://github.com/Dollson-me/Network_Security
 **Focus:** Windows administration, domain infrastructure, and system hardening.
 
 - **Topics:** Windows clients and servers, AD DS, domain controllers, organizational units, users/groups, GPO, DNS, DHCP, SMB/NTFS shares, DFS, RDP, PowerShell, BitLocker, AppLocker, auditing.
