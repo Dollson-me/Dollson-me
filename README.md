@@ -156,12 +156,11 @@ https://github.com/Dollson-me/Network_Security
 - **Portfolio themes:** Cloud IAM, EC2 network access, AWS vulnerability findings, web application protection.
 
 </details>
-
 ## Portfolio Projects & Lab Write-ups
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
 | **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
-| **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
+| **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">Link to project</a>|
 | **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects/index.md">Link to project</a>|
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects">Link to project</a>|
 | **Cisco Security Labs** | VLANs, routing, AAA, 802.1X, ACLs | <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects">Link to project</a>| |
