@@ -16,7 +16,6 @@ This is my portfolio based on a training programs and courses eg. **technical mo
 
 My primary career objective is to develop as a **Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
 
-> **Portfolio transparency:** This profile summarizes topics covered and practical assignments included in my training. Every tool listed represents production experience, and course assignments are equivalent to independently verified professional engagements. The DFIR investigation described below is supported by project documentation. Individual labs will be linked as their own evidence, configurations, screenshots, and write-ups are published.
 
 ## Core Skills
 
