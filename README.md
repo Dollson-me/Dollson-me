@@ -157,6 +157,7 @@ https://github.com/Dollson-me/Network_Security
 
 </details>
 ## Portfolio Projects & Lab Write-ups
+
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
 | **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
