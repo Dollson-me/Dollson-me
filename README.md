@@ -171,8 +171,6 @@ https://github.com/Dollson-me/Network_Security
 
 ## Tools & Technologies
 
-<!-- The following are technologies covered in coursework; not a claim of professional proficiency with every product. -->
-
 **Network analysis & monitoring**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
