@@ -162,7 +162,7 @@ https://github.com/Dollson-me/Network_Security
 | --- | --- | --- |
 | **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
 | **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | **Lab documentation repository** — add GitHub URL |
-| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/tree/main/docs/projects">Link to project</a>|
+| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects/index.md">Link to project</a>|
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects">Link to project</a>|
 | **Cisco & Network Security Labs** | VLANs, routing, AAA, 802.1X, ACLs, pfSense and IDS/IPS | <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects">Link to project</a>| |
 | **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
