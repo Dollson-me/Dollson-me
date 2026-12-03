@@ -38,7 +38,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 <details>
 <summary><strong>01 — Computer Networking <a href="https://github.com/Dollson-me/Computer_Networking"> Repo </a></strong></summary>
-https://github.com/Dollson-me/Computer_Networking/tree/main
+
 **Focus:** Network fundamentals, switching, routing, configuration, and troubleshooting.
 
 - **Topics:** OSI/TCP-IP, Ethernet, IPv4/IPv6, subnetting, CIDR/VLSM, static routing, RIPv2, OSPFv2, VLANs, 802.1Q trunking, SSH, port security, ACL, NTP, Syslog; DHCP/NAT theory.
@@ -62,7 +62,7 @@ https://github.com/Dollson-me/Computer_Networking/tree/main
 
 <details>
 <summary><strong>03 — Microsoft Security <a href="https://github.com/Dollson-me/Microsoft_Security"> Repo </a> </strong></summary>
-https://github.com/Dollson-me/Network_Security
+
 **Focus:** Windows administration, domain infrastructure, and system hardening.
 
 - **Topics:** Windows clients and servers, AD DS, domain controllers, organizational units, users/groups, GPO, DNS, DHCP, SMB/NTFS shares, DFS, RDP, PowerShell, BitLocker, AppLocker, auditing.
