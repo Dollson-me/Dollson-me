@@ -164,9 +164,11 @@ https://github.com/Dollson-me/Network_Security
 | **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects/index.md">Link to project</a>|
 | **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects">Link to project</a>|
 | **Cisco Security Labs** | VLANs, routing, AAA, 802.1X, ACLs | <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects">Link to project</a>| |
+| **Network monitoring** | Packet analysis, firewall configuration, pfSense rules, VPN, Suricata monitoring, intrusion detection| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> Link to project </a> |
 | **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
 | **Linux Security & Automation Labs** | SSH and web-server hardening, Bash backup, file-integrity monitoring, PAM, firewall | **Training labs** — add published scripts and evidence |
 
+Packet analysis, switch hardening, pfSense rules, VPN, Suricata monitoring
 **Publishing principle:** Each lab repository should include its goal, architecture, tools, configuration, test procedure, actual results, screenshots with sensitive information redacted, lessons learned, and a remediation/security section.
 
 ## Tools & Technologies
