@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cybersecurity | Blue Team | Infrastructure Security
+# Cybersecurity | Luke Dols
 
 **Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
 
