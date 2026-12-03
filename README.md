@@ -38,8 +38,8 @@ My primary career objective is to develop as a **Security Analyst (Blue Team)**,
 These are the **10 modules** covered in my learning pathway. Each module combines theory with technical exercises, demonstrations, or projects as documented in the training materials.
 
 <details>
-<summary><strong>01 — Computer Networking</strong></summary>
-
+<summary><strong>01 — Computer Networking <a href="https://github.com/Dollson-me/Computer_Networking"> Repo </a></strong></summary>
+https://github.com/Dollson-me/Computer_Networking/tree/main
 **Focus:** Network fundamentals, switching, routing, configuration, and troubleshooting.
 
 - **Topics:** OSI/TCP-IP, Ethernet, IPv4/IPv6, subnetting, CIDR/VLSM, static routing, RIPv2, OSPFv2, VLANs, 802.1Q trunking, SSH, port security, ACL, NTP, Syslog; DHCP/NAT theory.
