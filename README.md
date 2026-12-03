@@ -62,7 +62,7 @@ https://github.com/Dollson-me/Computer_Networking/tree/main
 </details>
 
 <details>
-<summary><strong>03 — Microsoft Security </strong></summary>
+<summary><strong>03 — Microsoft Security <a href="https://github.com/Dollson-me/Microsoft_Security"> Repo </a> </strong></summary>
 https://github.com/Dollson-me/Network_Security
 **Focus:** Windows administration, domain infrastructure, and system hardening.
 
@@ -158,7 +158,6 @@ https://github.com/Dollson-me/Network_Security
 </details>
 
 ## Portfolio Projects & Lab Write-ups
-https://github.com/Dollson-me/Network_Security/tree/main/docs/projects
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
 | **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
