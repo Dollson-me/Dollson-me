@@ -168,7 +168,6 @@ https://github.com/Dollson-me/Network_Security
 | **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
 | **Linux Security & Automation Labs** | SSH and web-server hardening, Bash backup, file-integrity monitoring, PAM, firewall | **Training labs** — add published scripts and evidence |
 
-Packet analysis, switch hardening, pfSense rules, VPN, Suricata monitoring
 **Publishing principle:** Each lab repository should include its goal, architecture, tools, configuration, test procedure, actual results, screenshots with sensitive information redacted, lessons learned, and a remediation/security section.
 
 ## Tools & Technologies
