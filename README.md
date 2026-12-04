@@ -155,7 +155,6 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 - **Portfolio themes:** Cloud IAM, EC2 network access, AWS vulnerability findings, web application protection.
 
 </details>
-## Portfolio Projects & Lab Write-ups
 
 | Project / Lab collection | Practical scope | Documentation |
 | --- | --- | --- |
