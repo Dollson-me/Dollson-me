@@ -4,7 +4,7 @@
 
 **Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
 
-`Ethical Hacking` · `Networking` · `Digital Forensics` · `Cloud Security`
+`Ethical Hacking` · `Digital Forensics` · `Cloud/OS Security` · `Networking` 
 
 </div>
 
