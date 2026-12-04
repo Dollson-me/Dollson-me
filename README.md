@@ -37,7 +37,7 @@ My primary career objective is to develop as a **Security Analyst (Blue Team)**,
 These are the **10 modules** covered in my learning pathway. Each module combines theory with technical exercises, demonstrations, or projects as documented in the training materials.
 
 <details>
-<summary><strong>01 — Computer Networking <a href="https://github.com/Dollson-me/Computer_Networking"> Repo </a></strong></summary>
+<summary><strong>01 - Computer Networking <a href="https://github.com/Dollson-me/Computer_Networking"> Repo </a></strong></summary>
 
 **Focus:** Network fundamentals, switching, routing, configuration, and troubleshooting.
 
@@ -49,7 +49,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details> 
-<summary><strong>02 — Network Security <a href="https://github.com/Dollson-me/Network_Security"> Repo </a><strong></summary>
+<summary><strong>02 - Network Security <a href="https://github.com/Dollson-me/Network_Security"> Repo </a><strong></summary>
 
 **Focus:** Defense of enterprise networks and investigation of suspicious traffic.
 
@@ -61,7 +61,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>03 — Microsoft Security <a href="https://github.com/Dollson-me/Microsoft_Security"> Repo </a> </strong></summary>
+<summary><strong>03 - Microsoft Security <a href="https://github.com/Dollson-me/Microsoft_Security"> Repo </a> </strong></summary>
 
 **Focus:** Windows administration, domain infrastructure, and system hardening.
 
@@ -73,7 +73,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>04 — Linux Security <a href="https://github.com/Dollson-me/Linux_Security"> Repo </a></strong></summary>
+<summary><strong>04 - Linux Security <a href="https://github.com/Dollson-me/Linux_Security"> Repo </a></strong></summary>
 
 **Focus:** Linux administration, service protection, and Bash automation.
 
@@ -85,7 +85,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>05 — Cybersecurity Infrastructure & Technology <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> Repo </a> </strong></summary>
+<summary><strong>05 - Cybersecurity Infrastructure & Technology <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology"> Repo </a> </strong></summary>
 
 **Focus:** Security operations technology and centralized threat monitoring.
 
@@ -97,7 +97,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>06 — Python Security <a href="https://github.com/Dollson-me/Python_Secutiry"> Repo </a></strong></summary>
+<summary><strong>06 - Python Security <a href="https://github.com/Dollson-me/Python_Secutiry"> Repo </a></strong></summary>
 
 **Focus:** Scripting fundamentals and security-oriented automation.
 
@@ -109,7 +109,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>07 — Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
+<summary><strong>07 - Ethical Hacking <a href="https://github.com/Dollson-me/Ethical_Hacking"> Repo </a></strong></summary>
 
 **Focus:** Authorized security assessment and understanding attacker techniques.
 
@@ -121,7 +121,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>08 — Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
+<summary><strong>08 - Digital Forensics & Incident Response (DFIR) <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response"> Repo </a></strong></summary>
 
 **Focus:** Investigation of incidents and analysis of digital evidence.
 
@@ -133,7 +133,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>09 — Internet of Things, RF & Container Security</strong></summary>
+<summary><strong>09 - Internet of Things, RF & Container Security</strong></summary>
 
 **Focus:** Embedded/wireless technologies together with cloud and container fundamentals.
 
@@ -145,7 +145,7 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 </details>
 
 <details>
-<summary><strong>10 — Cloud Security</strong></summary>
+<summary><strong>10 - Cloud Security</strong></summary>
 
 **Focus:** AWS administration and security controls.
 
