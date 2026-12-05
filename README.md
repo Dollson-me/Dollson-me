@@ -11,6 +11,8 @@
 ---
 
 ## About Me
+👀 Driven by curiosity 
+
 
 This is my portfolio based on a training programs and courses eg. **technical modules**: computer networks, Windows and Linux security, network defense, security monitoring, scripting, ethical hacking, digital forensics, IoT/container security, and AWS cloud security and also my knowledge form books and certifications.
 
