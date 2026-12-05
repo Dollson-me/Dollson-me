@@ -3,7 +3,8 @@
 <div align="center">
 
  | CyberSEC | 
-`APP/OS/Network Hardening` · `Ethical Hacking` · `Digital Forensics Investigations` 
+ 
+ `APP/OS/Network Hardening` · `Ethical Hacking` · `Digital Forensics Investigations` 
 
 </div>
 
