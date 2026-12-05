@@ -1,10 +1,8 @@
+ 👋 Hi, I’m Lvke Dlsn
 <div align="center">
 
-# Cybersecurity | Luke Dols
-
-**Cybersecurity learner focused on Security Operations, threat detection, digital forensics, incident response, and secure IT infrastructure.**
-
-`Ethical Hacking` · `Digital Forensics` · `Cloud/OS Security` · `Networking` 
+# | CyberSEC | 
+`APP/OS/Network Hardening` · `Ethical Hacking` · `Digital Forensics Investigations` 
 
 </div>
 
