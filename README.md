@@ -2,22 +2,30 @@
 
 <div align="center">
 
- | CyberSEC | 
+ **CyberSEC**
  
  `APP/OS/Network Hardening` · `Ethical Hacking` · `Digital Forensics Investigations` 
 
 </div>
 
----
+👀 About Me
+ Driven by sick curiosity 
 
-## About Me
-👀 Driven by curiosity 
+
+
+My primary career objective is to develop as a **Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
 
 
 This is my portfolio based on a training programs and courses eg. **technical modules**: computer networks, Windows and Linux security, network defense, security monitoring, scripting, ethical hacking, digital forensics, IoT/container security, and AWS cloud security and also my knowledge form books and certifications.
 
-My primary career objective is to develop as a **Security Analyst (Blue Team)**, with strong foundations in infrastructure, networking, threat investigation, and security automation. I also explore vulnerability assessment and offensive security to better understand attack techniques and defensive controls.
-
+| Project / Lab collection | Practical scope |
+| --- | --- |
+| <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">**DFIR Investigation** </a>| PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting |
+| <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">**Microsoft Domain & Emdpoint Security**</a> | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell|
+| <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects"> **Python ARP Spoof Detector / Netattacker**</a> | ARP table extraction, IP/MAC change checks, event logging, test scenario | 
+| <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects"> **Splunk / SIEM**</a> | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | 
+| <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects"> **Cisco Security** </a> | VLANs, routing, AAA, 802.1X, ACLs | 
+| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> **Network monitoring**  </a>| Packet analysis, firewall configuration, pfSense rules, VPN, Suricata 
 
 ## Core Skills
 
@@ -34,6 +42,85 @@ My primary career objective is to develop as a **Security Analyst (Blue Team)**,
 | **Cloud & containers** | AWS EC2, IAM, VPC, Security Groups, Inspector, Organizations, WAF, Docker |
 | **IoT & wireless fundamentals** | MQTT, RFID/NFC, SDR, GNU Radio, GQRX, HackRF, IoT attack-surface analysis, FlipperOne |
 
+
+
+## Tools & Technologies
+
+**Network analysis & monitoring**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Zeek](https://img.shields.io/badge/Zeek-304A66?style=flat-square)
+![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square)
+![Snort](https://img.shields.io/badge/Snort-E5422B?style=flat-square)
+![pfSense](https://img.shields.io/badge/pfSense-1D5A97?style=flat-square)
+![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)](#)
+[![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)](#)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000?logo=opentelemetry&logoColor=fff)](#)
+
+
+**SIEM, detection & investigation**
+
+![Splunk](https://img.shields.io/badge/Splunk-111111?style=flat-square&logo=splunk&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-6750A4?style=flat-square)
+![ClamAV](https://img.shields.io/badge/ClamAV-CC0000?style=flat-square)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square)
+![Volatility](https://img.shields.io/badge/Volatility-506070?style=flat-square)
+![Autopsy](https://img.shields.io/badge/Autopsy-505F72?style=flat-square)
+
+**Systems & scripting**
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+[![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)](#)
+
+[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
+
+[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff)](#)
+[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
+[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
+[![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+[![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)](#)
+[![Zsh](https://img.shields.io/badge/Zsh-F15A24?logo=zsh&logoColor=fff)](#)
+[![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](#)
+[![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white)](#)
+
+[![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
+[![Three.js](https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=fff)](#)
+**Cloud & infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
+[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
+[![MDN Web Docs](https://img.shields.io/badge/MDN%20Web%20Docs-000?logo=mdnwebdocs&logoColor=fff)](#)
+
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)](#)
+
+[![ESP32](https://img.shields.io/badge/ESP32-e7352c.svg?logo=espressif&logoColor=fff)](#)
+
+## Career Focus
+
+I am primarily interested in **SOC Analyst, Junior Security Analyst, and Blue Team** opportunities where I can apply network traffic analysis, security event investigation, Windows/Linux administration, scripting, and incident-response fundamentals.
+
+I am continuing to develop practical evidence through reproducible labs, security documentation, and small tools. Additional interests include **DFIR, threat hunting, vulnerability assessment, and cloud security**.
+
+## Certifications & Learning
+
+My current portfolio documents **coursework, laboratories, and projects**. Certifications will be listed here only after they have been earned and verified.
+
+## Contact
+
+- **LinkedIn:** Add my real LinkedIn profile URL here.
+- **GitHub projects:** Browse the repositories on this profile.
+- **Contact:** Add a professional email address if desired.
+
+---
 ## Training Modules
 
 These are the **10 modules** covered in my learning pathway. Each module combines theory with technical exercises, demonstrations, or projects as documented in the training materials.
@@ -158,96 +245,6 @@ These are the **10 modules** covered in my learning pathway. Each module combine
 
 </details>
 
-| Project / Lab collection | Practical scope | Documentation |
-| --- | --- | --- |
-| **DFIR Investigation** | PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">Link to project</a>|
-| **Microsoft Security Lab Environment** | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell, endpoint security | <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">Link to project</a>|
-| **Python ARP Spoof Detector** | ARP table extraction, IP/MAC change checks, event logging, test scenario | <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects/index.md">Link to project</a>|
-| **Splunk / SIEM Labs** | Event searches, log parsing, SPL, dashboards, Snort data and SOAR integration concepts | <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects">Link to project</a>|
-| **Cisco Security Labs** | VLANs, routing, AAA, 802.1X, ACLs | <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects">Link to project</a>| |
-| **Network monitoring** | Packet analysis, firewall configuration, pfSense rules, VPN, Suricata monitoring, intrusion detection| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> Link to project </a> |
-| **AWS Cloud Security Labs** | EC2, IAM, Security Groups, Inspector, Organizations and WAF | **Training labs** — add published write-ups |
-| **Linux Security & Automation Labs** | SSH and web-server hardening, Bash backup, file-integrity monitoring, PAM, firewall | **Training labs** — add published scripts and evidence |
-
-**Publishing principle:** Each lab repository should include its goal, architecture, tools, configuration, test procedure, actual results, screenshots with sensitive information redacted, lessons learned, and a remediation/security section.
-
-## Tools & Technologies
-
-**Network analysis & monitoring**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Zeek](https://img.shields.io/badge/Zeek-304A66?style=flat-square)
-![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square)
-![Snort](https://img.shields.io/badge/Snort-E5422B?style=flat-square)
-![pfSense](https://img.shields.io/badge/pfSense-1D5A97?style=flat-square)
-![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)](#)
-[![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)](#)
-[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000?logo=opentelemetry&logoColor=fff)](#)
-
-
-**SIEM, detection & investigation**
-
-![Splunk](https://img.shields.io/badge/Splunk-111111?style=flat-square&logo=splunk&logoColor=white)
-![YARA](https://img.shields.io/badge/YARA-6750A4?style=flat-square)
-![ClamAV](https://img.shields.io/badge/ClamAV-CC0000?style=flat-square)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square)
-![Volatility](https://img.shields.io/badge/Volatility-506070?style=flat-square)
-![Autopsy](https://img.shields.io/badge/Autopsy-505F72?style=flat-square)
-
-**Systems & scripting**
-
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-[![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)](#)
-
-[![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
-
-[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff)](#)
-[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
-[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
-[![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-[![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)](#)
-[![Zsh](https://img.shields.io/badge/Zsh-F15A24?logo=zsh&logoColor=fff)](#)
-[![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](#)
-[![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white)](#)
-
-[![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
-[![Three.js](https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=fff)](#)
-**Cloud & infrastructure**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
-[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
-[![MDN Web Docs](https://img.shields.io/badge/MDN%20Web%20Docs-000?logo=mdnwebdocs&logoColor=fff)](#)
-
-[![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)](#)
-
-[![ESP32](https://img.shields.io/badge/ESP32-e7352c.svg?logo=espressif&logoColor=fff)](#)
-
-## Career Focus
-
-I am primarily interested in **SOC Analyst, Junior Security Analyst, and Blue Team** opportunities where I can apply network traffic analysis, security event investigation, Windows/Linux administration, scripting, and incident-response fundamentals.
-
-I am continuing to develop practical evidence through reproducible labs, security documentation, and small tools. Additional interests include **DFIR, threat hunting, vulnerability assessment, and cloud security**.
-
-## Certifications & Learning
-
-My current portfolio documents **coursework, laboratories, and projects**. Certifications will be listed here only after they have been earned and verified.
-
-## Contact
-
-- **LinkedIn:** Add my real LinkedIn profile URL here.
-- **GitHub projects:** Browse the repositories on this profile.
-- **Contact:** Add a professional email address if desired.
-
----
 
 <div align="center">
 
