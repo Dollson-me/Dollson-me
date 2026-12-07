@@ -8,8 +8,9 @@
 
 </div>
 
-👀 About Me
- Driven by sick curiosity 
+👀 About Me:
+ 
+- Driven by sick curiosity and creativity
 
 
 
