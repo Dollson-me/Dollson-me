@@ -20,11 +20,16 @@ This is my portfolio based on a training programs and courses eg. **technical mo
 | Project / Lab collection | Practical scope |
 | --- | --- |
 | <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">**DFIR Investigation** </a>| PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting |
-| <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">**Microsoft Domain & Emdpoint Security**</a> | Training domain `cyber.local`, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell|
+| <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">**Microsoft Domain & Emdpoint Security**</a> | Training domain, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell|
 | <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects"> **Python ARP Spoof Detector / Netattacker**</a> | ARP table extraction, IP/MAC change checks, event logging, test scenario | 
-| <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects"> **Splunk / SIEM**</a> | SIEM & Log Analysis, Email Investigation, POP3 Communication, Honeypot Analysis, Threat Hunting, IoC Identification, Suspicious URL Analysis, Decoding, Digital Evidence Collection. | 
+| <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects"> **Splunk / SIEM**</a> | SIEM & Log Analysis, Email Investigation, POP3 Communication, Honeypot Analysis, Threat Hunting, IoC Identification, Suspicious URL Analysis, Decoding, Digital Evidence Collection | 
+| <a href="https://github.com/Dollson-me/Ethical_Hacking/tree/main/docs/projects"> **Ethical Hacking**  </a>| Infrastructure Penetration Testing, Password Cracking, File Investigation, Hash Analysis, Network Discovery, Port Scanning, Vulnerability Assessment, Exploitation, Privilege Escalation, Root Access |
 | <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects"> **Cisco Security** </a> | VLANs, routing, AAA, 802.1X, ACLs | 
-| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> **Network monitoring**  </a>| IDS Deployment, Custom Rule Configuration, Security Monitoring, Attack Simulation % Detection Testing |
+| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> **Network monitoring**  </a>| IDS Deployment, Custom Rule Configuration, Security Monitoring, Attack Simulation & Detection Testing |
+
+
+
+
 
 ## Core Skills
 
