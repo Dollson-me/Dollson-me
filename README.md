@@ -19,15 +19,13 @@ This is my portfolio based on a training programs and courses eg. **technical mo
 
 | Project / Lab collection | Practical scope |
 | --- | --- |
-| <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">**DFIR Investigation** </a>| PCAP analysis with Wireshark/Zeek, network artifact identification, Windows startup and file investigation, reporting |
-| <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">**Microsoft Domain & Emdpoint Security**</a> | Training domain, Windows Server, AD DS, DNS/DHCP, GPO, PowerShell|
-| <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects"> **Python ARP Spoof Detector / Netattacker**</a> | ARP table extraction, IP/MAC change checks, event logging, test scenario | 
-| <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects"> **Splunk / SIEM**</a> | SIEM & Log Analysis, Email Investigation, POP3 Communication, Honeypot Analysis, Threat Hunting, IoC Identification, Suspicious URL Analysis, Decoding, Digital Evidence Collection | 
+| <a href="https://github.com/Dollson-me/Digital_Forensics_-_Incident_Response/tree/main/docs/projects">**DFIR Host Investigation** </a>| Network Forensics, PCAP Analysis, Malware Identification, Static Malware Analysis, Persistence Detection, Registry Analysis, Hidden Account Discovery, IoC Analysis, File Signature Recovery |
+| <a href="https://github.com/Dollson-me/Cyber_Infrastructure_Technology/tree/main/docs/projects"> **SIEM / Splunk**</a> | SIEM & Log Analysis, Email Investigation, POP3 Communication, Honeypot Analysis, Threat Hunting, IoC Identification, Suspicious URL Analysis, Decoding, Digital Evidence Collection | 
 | <a href="https://github.com/Dollson-me/Ethical_Hacking/tree/main/docs/projects"> **Ethical Hacking**  </a>| Infrastructure Penetration Testing, Password Cracking, File Investigation, Hash Analysis, Network Discovery, Port Scanning, Vulnerability Assessment, Exploitation, Privilege Escalation, Root Access |
-| <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects"> **Cisco Security** </a> | VLANs, routing, AAA, 802.1X, ACLs | 
-| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> **Network monitoring**  </a>| IDS Deployment, Custom Rule Configuration, Security Monitoring, Attack Simulation & Detection Testing |
-
-
+| <a href="https://github.com/Dollson-me/Network_Security/tree/main/docs/projects"> **Network Security**  </a>| IDS Deployment, Custom Rule Configuration (Suricata), Security Monitoring, Attack's Simulation & Detection Testing, Event Analysis, Security Control Assessment|
+| <a href="https://github.com/Dollson-me/Computer_Networking/tree/main/docs/projects"> **Cisco Configuration** </a> | IPv4 Addressing & Subnetting, VLAN Segmentation, 802.1Q Trunking, Inter-VLAN Routing, OSPF Dynamic Routing, Port Security, Extended ACLs, Network Device Hardening, SSH Configuration| 
+| <a href="https://github.com/Dollson-me/Microsoft_Security/tree/main/docs/projects">**MS Domain Hardening**</a> |AD Deployment, DC Configuration, User & Group Management, Organizational Units, Group Policy, Account Lockout Policies, Access Control, SMB File Sharing, DNS & DHCP Configuration|
+| <a href="https://github.com/Dollson-me/Python_Secutiry/blob/main/docs/projects"> **Python ARP Spoof Detector / Netattacker**</a> | Security Automation, TCP SYN Port Scanning, ICMP Host Discovery, Packet Crafting, SSH Brute-Force Testing, ARP Table Analysis, ARP Spoofing Detection, MITM Detection, MAC Address Correlation, Exception Handling | 
 
 
 
